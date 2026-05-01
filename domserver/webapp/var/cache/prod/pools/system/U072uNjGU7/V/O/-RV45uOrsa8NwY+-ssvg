@@ -1,0 +1,120 @@
+<?php //78b93ec858e0a9301d441249559b5b10
+
+return [PHP_INT_MAX, static fn () => \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['Doctrine\\ORM\\Query\\ParserResult'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Query\\ParserResult')),
+        clone ($p['Doctrine\\ORM\\Query\\Exec\\SingleSelectSqlFinalizer'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Query\\Exec\\SingleSelectSqlFinalizer')),
+        clone ($p['Doctrine\\ORM\\Query\\ResultSetMapping'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Query\\ResultSetMapping')),
+    ],
+    null,
+    [
+        'Doctrine\\ORM\\Query\\Exec\\SingleSelectSqlFinalizer' => [
+            'sql' => [
+                1 => 'SELECT c0_.clarid AS clarid_0, c0_.externalid AS externalid_1, c0_.submittime AS submittime_2, c0_.jury_member AS jury_member_3, c0_.category AS category_4, c0_.queue AS queue_5, c0_.body AS body_6, c0_.answered AS answered_7, c0_.probid AS probid_8, c0_.cid AS cid_9, c0_.respid AS respid_10, c0_.sender AS sender_11, c0_.recipient AS recipient_12 FROM clarification c0_ WHERE c0_.cid = ? AND c0_.probid IS NOT NULL AND c0_.sender IS NULL AND (c0_.recipient IS NULL OR c0_.recipient = ?) ORDER BY c0_.submittime DESC',
+            ],
+        ],
+        'stdClass' => [
+            'aliasMap' => [
+                2 => [
+                    'clar' => 'App\\Entity\\Clarification',
+                ],
+            ],
+            'fieldMappings' => [
+                2 => [
+                    'clarid_0' => 'clarid',
+                    'externalid_1' => 'externalid',
+                    'submittime_2' => 'submittime',
+                    'jury_member_3' => 'jury_member',
+                    'category_4' => 'category',
+                    'queue_5' => 'queue',
+                    'body_6' => 'body',
+                    'answered_7' => 'answered',
+                ],
+            ],
+            'columnAliasMappings' => [
+                2 => [
+                    'App\\Entity\\Clarification' => [
+                        'clar' => [
+                            'clarid' => 'clarid_0',
+                            'externalid' => 'externalid_1',
+                            'submittime' => 'submittime_2',
+                            'jury_member' => 'jury_member_3',
+                            'category' => 'category_4',
+                            'queue' => 'queue_5',
+                            'body' => 'body_6',
+                            'answered' => 'answered_7',
+                        ],
+                    ],
+                ],
+            ],
+            'typeMappings' => [
+                2 => [
+                    'probid_8' => 'integer',
+                    'cid_9' => 'integer',
+                    'respid_10' => 'integer',
+                    'sender_11' => 'integer',
+                    'recipient_12' => 'integer',
+                ],
+            ],
+            'entityMappings' => [
+                2 => [
+                    'clar' => null,
+                ],
+            ],
+            'metaMappings' => [
+                2 => [
+                    'probid_8' => 'probid',
+                    'cid_9' => 'cid',
+                    'respid_10' => 'respid',
+                    'sender_11' => 'sender',
+                    'recipient_12' => 'recipient',
+                ],
+            ],
+            'columnOwnerMap' => [
+                2 => [
+                    'clarid_0' => 'clar',
+                    'externalid_1' => 'clar',
+                    'submittime_2' => 'clar',
+                    'jury_member_3' => 'clar',
+                    'category_4' => 'clar',
+                    'queue_5' => 'clar',
+                    'body_6' => 'clar',
+                    'answered_7' => 'clar',
+                    'probid_8' => 'clar',
+                    'cid_9' => 'clar',
+                    'respid_10' => 'clar',
+                    'sender_11' => 'clar',
+                    'recipient_12' => 'clar',
+                ],
+            ],
+            'declaringClasses' => [
+                2 => [
+                    'clarid_0' => 'App\\Entity\\Clarification',
+                    'externalid_1' => 'App\\Entity\\Clarification',
+                    'submittime_2' => 'App\\Entity\\Clarification',
+                    'jury_member_3' => 'App\\Entity\\Clarification',
+                    'category_4' => 'App\\Entity\\Clarification',
+                    'queue_5' => 'App\\Entity\\Clarification',
+                    'body_6' => 'App\\Entity\\Clarification',
+                    'answered_7' => 'App\\Entity\\Clarification',
+                ],
+            ],
+        ],
+    ],
+    $o[0],
+    [
+        [
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'sqlExecutor' => null,
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'sqlFinalizer' => $o[1],
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'resultSetMapping' => $o[2],
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'parameterMappings' => [
+                'cid' => [
+                    0,
+                ],
+                'teamid' => [
+                    1,
+                ],
+            ],
+        ],
+    ]
+)];

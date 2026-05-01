@@ -1,0 +1,178 @@
+<?php //87646aec7a7d2db734c6c786f2a7da39
+
+return [PHP_INT_MAX, static fn () => \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['Doctrine\\ORM\\Query\\ParserResult'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Query\\ParserResult')),
+        clone ($p['Doctrine\\ORM\\Query\\Exec\\SingleSelectSqlFinalizer'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Query\\Exec\\SingleSelectSqlFinalizer')),
+        clone ($p['Doctrine\\ORM\\Query\\ResultSetMapping'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Query\\ResultSetMapping')),
+    ],
+    null,
+    [
+        'Doctrine\\ORM\\Query\\Exec\\SingleSelectSqlFinalizer' => [
+            'sql' => [
+                1 => 'SELECT COUNT(t0_.testcaseid) AS sclr_0, c1_.shortname AS shortname_1, c1_.points AS points_2, c1_.allow_submit AS allow_submit_3, c1_.allow_judge AS allow_judge_4, c1_.color AS color_5, c1_.lazy_eval_results AS lazy_eval_results_6, p2_.probid AS probid_7, p2_.externalid AS externalid_8, p2_.name AS name_9, p2_.timelimit AS timelimit_10, p2_.memlimit AS memlimit_11, p2_.outputlimit AS outputlimit_12, p2_.special_compare_args AS special_compare_args_13, p2_.problemstatement_type AS problemstatement_type_14, p2_.types AS types_15, p2_.multipass_limit AS multipass_limit_16, c1_.cid AS cid_17, c1_.probid AS probid_18, p2_.special_compare AS special_compare_19, p2_.special_run AS special_run_20 FROM contestproblem c1_ INNER JOIN problem p2_ ON c1_.probid = p2_.probid LEFT JOIN testcase t0_ ON p2_.probid = t0_.probid WHERE c1_.cid = ? AND c1_.allow_submit = 1 GROUP BY c1_.probid ORDER BY c1_.shortname ASC',
+            ],
+        ],
+        'stdClass' => [
+            'isMixed' => [
+                2 => true,
+            ],
+            'aliasMap' => [
+                2 => [
+                    'cp' => 'App\\Entity\\ContestProblem',
+                    'p' => 'App\\Entity\\Problem',
+                ],
+            ],
+            'relationMap' => [
+                2 => [
+                    'p' => 'problem',
+                ],
+            ],
+            'parentAliasMap' => [
+                2 => [
+                    'p' => 'cp',
+                ],
+            ],
+            'fieldMappings' => [
+                2 => [
+                    'shortname_1' => 'shortname',
+                    'points_2' => 'points',
+                    'allow_submit_3' => 'allowSubmit',
+                    'allow_judge_4' => 'allowJudge',
+                    'color_5' => 'color',
+                    'lazy_eval_results_6' => 'lazyEvalResults',
+                    'probid_7' => 'probid',
+                    'externalid_8' => 'externalid',
+                    'name_9' => 'name',
+                    'timelimit_10' => 'timelimit',
+                    'memlimit_11' => 'memlimit',
+                    'outputlimit_12' => 'outputlimit',
+                    'special_compare_args_13' => 'special_compare_args',
+                    'problemstatement_type_14' => 'problemstatement_type',
+                    'types_15' => 'types',
+                    'multipass_limit_16' => 'multipassLimit',
+                ],
+            ],
+            'columnAliasMappings' => [
+                2 => [
+                    'App\\Entity\\ContestProblem' => [
+                        'cp' => [
+                            'shortname' => 'shortname_1',
+                            'points' => 'points_2',
+                            'allowSubmit' => 'allow_submit_3',
+                            'allowJudge' => 'allow_judge_4',
+                            'color' => 'color_5',
+                            'lazyEvalResults' => 'lazy_eval_results_6',
+                        ],
+                    ],
+                    'App\\Entity\\Problem' => [
+                        'p' => [
+                            'probid' => 'probid_7',
+                            'externalid' => 'externalid_8',
+                            'name' => 'name_9',
+                            'timelimit' => 'timelimit_10',
+                            'memlimit' => 'memlimit_11',
+                            'outputlimit' => 'outputlimit_12',
+                            'special_compare_args' => 'special_compare_args_13',
+                            'problemstatement_type' => 'problemstatement_type_14',
+                            'types' => 'types_15',
+                            'multipassLimit' => 'multipass_limit_16',
+                        ],
+                    ],
+                ],
+            ],
+            'scalarMappings' => [
+                2 => [
+                    'sclr_0' => 'testdatacount',
+                ],
+            ],
+            'typeMappings' => [
+                2 => [
+                    'sclr_0' => 'integer',
+                    'cid_17' => 'integer',
+                    'probid_18' => 'integer',
+                    'special_compare_19' => 'string',
+                    'special_run_20' => 'string',
+                ],
+            ],
+            'entityMappings' => [
+                2 => [
+                    'cp' => null,
+                ],
+            ],
+            'metaMappings' => [
+                2 => [
+                    'cid_17' => 'cid',
+                    'probid_18' => 'probid',
+                    'special_compare_19' => 'special_compare',
+                    'special_run_20' => 'special_run',
+                ],
+            ],
+            'columnOwnerMap' => [
+                2 => [
+                    'shortname_1' => 'cp',
+                    'points_2' => 'cp',
+                    'allow_submit_3' => 'cp',
+                    'allow_judge_4' => 'cp',
+                    'color_5' => 'cp',
+                    'lazy_eval_results_6' => 'cp',
+                    'probid_7' => 'p',
+                    'externalid_8' => 'p',
+                    'name_9' => 'p',
+                    'timelimit_10' => 'p',
+                    'memlimit_11' => 'p',
+                    'outputlimit_12' => 'p',
+                    'special_compare_args_13' => 'p',
+                    'problemstatement_type_14' => 'p',
+                    'types_15' => 'p',
+                    'multipass_limit_16' => 'p',
+                    'cid_17' => 'cp',
+                    'probid_18' => 'cp',
+                    'special_compare_19' => 'p',
+                    'special_run_20' => 'p',
+                ],
+            ],
+            'declaringClasses' => [
+                2 => [
+                    'shortname_1' => 'App\\Entity\\ContestProblem',
+                    'points_2' => 'App\\Entity\\ContestProblem',
+                    'allow_submit_3' => 'App\\Entity\\ContestProblem',
+                    'allow_judge_4' => 'App\\Entity\\ContestProblem',
+                    'color_5' => 'App\\Entity\\ContestProblem',
+                    'lazy_eval_results_6' => 'App\\Entity\\ContestProblem',
+                    'probid_7' => 'App\\Entity\\Problem',
+                    'externalid_8' => 'App\\Entity\\Problem',
+                    'name_9' => 'App\\Entity\\Problem',
+                    'timelimit_10' => 'App\\Entity\\Problem',
+                    'memlimit_11' => 'App\\Entity\\Problem',
+                    'outputlimit_12' => 'App\\Entity\\Problem',
+                    'special_compare_args_13' => 'App\\Entity\\Problem',
+                    'problemstatement_type_14' => 'App\\Entity\\Problem',
+                    'types_15' => 'App\\Entity\\Problem',
+                    'multipass_limit_16' => 'App\\Entity\\Problem',
+                ],
+            ],
+            'isIdentifierColumn' => [
+                2 => [
+                    'cp' => [
+                        'cid_17' => true,
+                        'probid_18' => true,
+                    ],
+                ],
+            ],
+        ],
+    ],
+    $o[0],
+    [
+        [
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'sqlExecutor' => null,
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'sqlFinalizer' => $o[1],
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'resultSetMapping' => $o[2],
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'parameterMappings' => [
+                'cid' => [
+                    0,
+                ],
+            ],
+        ],
+    ]
+)];

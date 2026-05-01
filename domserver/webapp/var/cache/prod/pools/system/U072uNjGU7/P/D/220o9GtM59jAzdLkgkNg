@@ -1,0 +1,107 @@
+<?php //935079d95622690c1697e20fac5914d5
+
+return [PHP_INT_MAX, static fn () => \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['Doctrine\\ORM\\Query\\ParserResult'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Query\\ParserResult')),
+        clone ($p['Doctrine\\ORM\\Query\\Exec\\SingleSelectSqlFinalizer'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Query\\Exec\\SingleSelectSqlFinalizer')),
+        clone ($p['Doctrine\\ORM\\Query\\ResultSetMapping'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Query\\ResultSetMapping')),
+    ],
+    null,
+    [
+        'Doctrine\\ORM\\Query\\Exec\\SingleSelectSqlFinalizer' => [
+            'sql' => [
+                1 => 'SELECT DISTINCT r0_.rejudgingid AS rejudgingid_0, r0_.starttime AS starttime_1, r0_.endtime AS endtime_2, r0_.reason AS reason_3, r0_.valid AS valid_4, r0_.auto_apply AS auto_apply_5, r0_.`repeat` AS repeat_6, r0_.userid_start AS userid_start_7, r0_.userid_finish AS userid_finish_8, r0_.repeat_rejudgingid AS repeat_rejudgingid_9 FROM rejudging r0_ LEFT JOIN judging j1_ ON (j1_.rejudgingid = r0_.rejudgingid) WHERE j1_.cid = ? ORDER BY r0_.rejudgingid DESC',
+            ],
+        ],
+        'stdClass' => [
+            'aliasMap' => [
+                2 => [
+                    'r' => 'App\\Entity\\Rejudging',
+                ],
+            ],
+            'fieldMappings' => [
+                2 => [
+                    'rejudgingid_0' => 'rejudgingid',
+                    'starttime_1' => 'starttime',
+                    'endtime_2' => 'endtime',
+                    'reason_3' => 'reason',
+                    'valid_4' => 'valid',
+                    'auto_apply_5' => 'autoApply',
+                    'repeat_6' => 'repeat',
+                ],
+            ],
+            'columnAliasMappings' => [
+                2 => [
+                    'App\\Entity\\Rejudging' => [
+                        'r' => [
+                            'rejudgingid' => 'rejudgingid_0',
+                            'starttime' => 'starttime_1',
+                            'endtime' => 'endtime_2',
+                            'reason' => 'reason_3',
+                            'valid' => 'valid_4',
+                            'autoApply' => 'auto_apply_5',
+                            'repeat' => 'repeat_6',
+                        ],
+                    ],
+                ],
+            ],
+            'typeMappings' => [
+                2 => [
+                    'userid_start_7' => 'integer',
+                    'userid_finish_8' => 'integer',
+                    'repeat_rejudgingid_9' => 'integer',
+                ],
+            ],
+            'entityMappings' => [
+                2 => [
+                    'r' => null,
+                ],
+            ],
+            'metaMappings' => [
+                2 => [
+                    'userid_start_7' => 'userid_start',
+                    'userid_finish_8' => 'userid_finish',
+                    'repeat_rejudgingid_9' => 'repeat_rejudgingid',
+                ],
+            ],
+            'columnOwnerMap' => [
+                2 => [
+                    'rejudgingid_0' => 'r',
+                    'starttime_1' => 'r',
+                    'endtime_2' => 'r',
+                    'reason_3' => 'r',
+                    'valid_4' => 'r',
+                    'auto_apply_5' => 'r',
+                    'repeat_6' => 'r',
+                    'userid_start_7' => 'r',
+                    'userid_finish_8' => 'r',
+                    'repeat_rejudgingid_9' => 'r',
+                ],
+            ],
+            'declaringClasses' => [
+                2 => [
+                    'rejudgingid_0' => 'App\\Entity\\Rejudging',
+                    'starttime_1' => 'App\\Entity\\Rejudging',
+                    'endtime_2' => 'App\\Entity\\Rejudging',
+                    'reason_3' => 'App\\Entity\\Rejudging',
+                    'valid_4' => 'App\\Entity\\Rejudging',
+                    'auto_apply_5' => 'App\\Entity\\Rejudging',
+                    'repeat_6' => 'App\\Entity\\Rejudging',
+                ],
+            ],
+        ],
+    ],
+    $o[0],
+    [
+        [
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'sqlExecutor' => null,
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'sqlFinalizer' => $o[1],
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'resultSetMapping' => $o[2],
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'parameterMappings' => [
+                'contest' => [
+                    0,
+                ],
+            ],
+        ],
+    ]
+)];

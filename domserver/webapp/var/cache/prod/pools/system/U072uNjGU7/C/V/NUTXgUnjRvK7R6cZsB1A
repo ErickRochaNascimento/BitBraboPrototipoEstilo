@@ -1,0 +1,46 @@
+<?php //a47d1ecd319747b80d4a1ca54b9bb0df
+
+return [PHP_INT_MAX, static fn () => \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['Doctrine\\ORM\\Query\\ParserResult'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Query\\ParserResult')),
+        clone ($p['Doctrine\\ORM\\Query\\Exec\\SingleSelectSqlFinalizer'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Query\\Exec\\SingleSelectSqlFinalizer')),
+        clone ($p['Doctrine\\ORM\\Query\\ResultSetMapping'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Query\\ResultSetMapping')),
+    ],
+    null,
+    [
+        'Doctrine\\ORM\\Query\\Exec\\SingleSelectSqlFinalizer' => [
+            'sql' => [
+                1 => 'SELECT j0_.judgehostid AS judgehostid_0, j1_.endtime AS endtime_1, j1_.start_time AS start_time_2 FROM judgetask j2_ INNER JOIN judging_run j1_ ON (j1_.judgetaskid = j2_.judgetaskid) INNER JOIN judging j3_ ON j1_.judgingid = j3_.judgingid INNER JOIN judgehost j0_ ON j2_.judgehostid = j0_.judgehostid WHERE j1_.start_time IS NOT NULL AND j1_.endtime IS NOT NULL AND j1_.endtime >= ?',
+            ],
+        ],
+        'stdClass' => [
+            'scalarMappings' => [
+                2 => [
+                    'judgehostid_0' => 'judgehostid',
+                    'endtime_1' => 'endtime',
+                    'start_time_2' => 'startTime',
+                ],
+            ],
+            'typeMappings' => [
+                2 => [
+                    'judgehostid_0' => 'integer',
+                    'endtime_1' => 'decimal',
+                    'start_time_2' => 'decimal',
+                ],
+            ],
+        ],
+    ],
+    $o[0],
+    [
+        [
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'sqlExecutor' => null,
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'sqlFinalizer' => $o[1],
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'resultSetMapping' => $o[2],
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'parameterMappings' => [
+                'five_hours_ago' => [
+                    0,
+                ],
+            ],
+        ],
+    ]
+)];

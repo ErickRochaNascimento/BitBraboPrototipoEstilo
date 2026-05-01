@@ -1,0 +1,78 @@
+<?php //0cd3dfd0c0b953da420fc3d2d10dadc2
+
+return [PHP_INT_MAX, static fn () => \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['Doctrine\\ORM\\Query\\ParserResult'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Query\\ParserResult')),
+        clone ($p['Doctrine\\ORM\\Query\\Exec\\SingleSelectSqlFinalizer'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Query\\Exec\\SingleSelectSqlFinalizer')),
+        clone ($p['Doctrine\\ORM\\Query\\ResultSetMapping'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Query\\ResultSetMapping')),
+    ],
+    null,
+    [
+        'Doctrine\\ORM\\Query\\Exec\\SingleSelectSqlFinalizer' => [
+            'sql' => [
+                1 => 'SELECT j0_.judgehostid AS judgehostid_0, j0_.hostname AS hostname_1, j0_.enabled AS enabled_2, j0_.polltime AS polltime_3, j0_.hidden AS hidden_4 FROM judgehost j0_ WHERE j0_.hidden = 0',
+            ],
+        ],
+        'stdClass' => [
+            'aliasMap' => [
+                2 => [
+                    'j' => 'App\\Entity\\Judgehost',
+                ],
+            ],
+            'fieldMappings' => [
+                2 => [
+                    'judgehostid_0' => 'judgehostid',
+                    'hostname_1' => 'hostname',
+                    'enabled_2' => 'enabled',
+                    'polltime_3' => 'polltime',
+                    'hidden_4' => 'hidden',
+                ],
+            ],
+            'columnAliasMappings' => [
+                2 => [
+                    'App\\Entity\\Judgehost' => [
+                        'j' => [
+                            'judgehostid' => 'judgehostid_0',
+                            'hostname' => 'hostname_1',
+                            'enabled' => 'enabled_2',
+                            'polltime' => 'polltime_3',
+                            'hidden' => 'hidden_4',
+                        ],
+                    ],
+                ],
+            ],
+            'entityMappings' => [
+                2 => [
+                    'j' => null,
+                ],
+            ],
+            'columnOwnerMap' => [
+                2 => [
+                    'judgehostid_0' => 'j',
+                    'hostname_1' => 'j',
+                    'enabled_2' => 'j',
+                    'polltime_3' => 'j',
+                    'hidden_4' => 'j',
+                ],
+            ],
+            'declaringClasses' => [
+                2 => [
+                    'judgehostid_0' => 'App\\Entity\\Judgehost',
+                    'hostname_1' => 'App\\Entity\\Judgehost',
+                    'enabled_2' => 'App\\Entity\\Judgehost',
+                    'polltime_3' => 'App\\Entity\\Judgehost',
+                    'hidden_4' => 'App\\Entity\\Judgehost',
+                ],
+            ],
+        ],
+    ],
+    $o[0],
+    [
+        [
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'sqlExecutor' => null,
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'sqlFinalizer' => $o[1],
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'resultSetMapping' => $o[2],
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'parameterMappings' => [],
+        ],
+    ]
+)];

@@ -1,0 +1,90 @@
+<?php //7b7add580bd3abd88af45a08e8581196
+
+return [PHP_INT_MAX, static fn () => \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['Doctrine\\ORM\\Query\\ParserResult'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Query\\ParserResult')),
+        clone ($p['Doctrine\\ORM\\Query\\Exec\\SingleSelectSqlFinalizer'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Query\\Exec\\SingleSelectSqlFinalizer')),
+        clone ($p['Doctrine\\ORM\\Query\\ResultSetMapping'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Query\\ResultSetMapping')),
+    ],
+    null,
+    [
+        'Doctrine\\ORM\\Query\\Exec\\SingleSelectSqlFinalizer' => [
+            'sql' => [
+                1 => 'SELECT t0_.categoryid AS categoryid_0, t0_.externalid AS externalid_1, t0_.icpcid AS icpcid_2, t0_.name AS name_3, t0_.sortorder AS sortorder_4, t0_.color AS color_5, t0_.visible AS visible_6, t0_.allow_self_registration AS allow_self_registration_7 FROM team_category t0_ ORDER BY t0_.name ASC',
+            ],
+        ],
+        'stdClass' => [
+            'aliasMap' => [
+                2 => [
+                    'tc' => 'App\\Entity\\TeamCategory',
+                ],
+            ],
+            'fieldMappings' => [
+                2 => [
+                    'categoryid_0' => 'categoryid',
+                    'externalid_1' => 'externalid',
+                    'icpcid_2' => 'icpcid',
+                    'name_3' => 'name',
+                    'sortorder_4' => 'sortorder',
+                    'color_5' => 'color',
+                    'visible_6' => 'visible',
+                    'allow_self_registration_7' => 'allow_self_registration',
+                ],
+            ],
+            'columnAliasMappings' => [
+                2 => [
+                    'App\\Entity\\TeamCategory' => [
+                        'tc' => [
+                            'categoryid' => 'categoryid_0',
+                            'externalid' => 'externalid_1',
+                            'icpcid' => 'icpcid_2',
+                            'name' => 'name_3',
+                            'sortorder' => 'sortorder_4',
+                            'color' => 'color_5',
+                            'visible' => 'visible_6',
+                            'allow_self_registration' => 'allow_self_registration_7',
+                        ],
+                    ],
+                ],
+            ],
+            'entityMappings' => [
+                2 => [
+                    'tc' => null,
+                ],
+            ],
+            'columnOwnerMap' => [
+                2 => [
+                    'categoryid_0' => 'tc',
+                    'externalid_1' => 'tc',
+                    'icpcid_2' => 'tc',
+                    'name_3' => 'tc',
+                    'sortorder_4' => 'tc',
+                    'color_5' => 'tc',
+                    'visible_6' => 'tc',
+                    'allow_self_registration_7' => 'tc',
+                ],
+            ],
+            'declaringClasses' => [
+                2 => [
+                    'categoryid_0' => 'App\\Entity\\TeamCategory',
+                    'externalid_1' => 'App\\Entity\\TeamCategory',
+                    'icpcid_2' => 'App\\Entity\\TeamCategory',
+                    'name_3' => 'App\\Entity\\TeamCategory',
+                    'sortorder_4' => 'App\\Entity\\TeamCategory',
+                    'color_5' => 'App\\Entity\\TeamCategory',
+                    'visible_6' => 'App\\Entity\\TeamCategory',
+                    'allow_self_registration_7' => 'App\\Entity\\TeamCategory',
+                ],
+            ],
+        ],
+    ],
+    $o[0],
+    [
+        [
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'sqlExecutor' => null,
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'sqlFinalizer' => $o[1],
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'resultSetMapping' => $o[2],
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'parameterMappings' => [],
+        ],
+    ]
+)];

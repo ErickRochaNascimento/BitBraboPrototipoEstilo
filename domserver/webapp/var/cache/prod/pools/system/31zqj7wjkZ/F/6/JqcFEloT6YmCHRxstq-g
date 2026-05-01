@@ -1,0 +1,207 @@
+<?php //App.Entity.Problem
+
+return [PHP_INT_MAX, static fn () => \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        (($f = &\Symfony\Component\VarExporter\Internal\Registry::$factories)['Symfony\\Component\\Validator\\Mapping\\ClassMetadata'] ?? \Symfony\Component\VarExporter\Internal\Registry::f('Symfony\\Component\\Validator\\Mapping\\ClassMetadata'))(),
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['Symfony\\Bridge\\Doctrine\\Validator\\Constraints\\UniqueEntity'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Symfony\\Bridge\\Doctrine\\Validator\\Constraints\\UniqueEntity')),
+        ($f['Symfony\\Component\\Validator\\Mapping\\PropertyMetadata'] ?? \Symfony\Component\VarExporter\Internal\Registry::f('Symfony\\Component\\Validator\\Mapping\\PropertyMetadata'))(),
+        clone ($p['Symfony\\Component\\Validator\\Constraints\\NotBlank'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Symfony\\Component\\Validator\\Constraints\\NotBlank')),
+        $f['Symfony\\Component\\Validator\\Mapping\\PropertyMetadata'](),
+        clone ($p['Symfony\\Component\\Validator\\Constraints\\GreaterThan'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Symfony\\Component\\Validator\\Constraints\\GreaterThan')),
+        $f['Symfony\\Component\\Validator\\Mapping\\PropertyMetadata'](),
+        clone $p['Symfony\\Component\\Validator\\Constraints\\GreaterThan'],
+        $f['Symfony\\Component\\Validator\\Mapping\\PropertyMetadata'](),
+        clone $p['Symfony\\Component\\Validator\\Constraints\\GreaterThan'],
+        $f['Symfony\\Component\\Validator\\Mapping\\PropertyMetadata'](),
+        clone ($p['Symfony\\Component\\Validator\\Constraints\\File'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Symfony\\Component\\Validator\\Constraints\\File')),
+        $f['Symfony\\Component\\Validator\\Mapping\\PropertyMetadata'](),
+        clone $p['Symfony\\Component\\Validator\\Constraints\\GreaterThan'],
+    ],
+    null,
+    [
+        'stdClass' => [
+            'constraints' => [
+                [
+                    $o[1],
+                ],
+                2 => [
+                    $o[3],
+                ],
+                4 => [
+                    $o[5],
+                ],
+                6 => [
+                    $o[7],
+                ],
+                8 => [
+                    $o[9],
+                ],
+                10 => [
+                    $o[11],
+                ],
+                12 => [
+                    $o[13],
+                ],
+            ],
+            'constraintsByGroup' => [
+                [
+                    'Default' => [
+                        $o[1],
+                    ],
+                    'Problem' => [
+                        $o[1],
+                    ],
+                ],
+                2 => [
+                    'Default' => [
+                        $o[3],
+                    ],
+                    'Problem' => [
+                        $o[3],
+                    ],
+                ],
+                4 => [
+                    'Default' => [
+                        $o[5],
+                    ],
+                    'Problem' => [
+                        $o[5],
+                    ],
+                ],
+                6 => [
+                    'Default' => [
+                        $o[7],
+                    ],
+                    'Problem' => [
+                        $o[7],
+                    ],
+                ],
+                8 => [
+                    'Default' => [
+                        $o[9],
+                    ],
+                    'Problem' => [
+                        $o[9],
+                    ],
+                ],
+                10 => [
+                    'Default' => [
+                        $o[11],
+                    ],
+                    'Problem' => [
+                        $o[11],
+                    ],
+                ],
+                12 => [
+                    'Default' => [
+                        $o[13],
+                    ],
+                    'Problem' => [
+                        $o[13],
+                    ],
+                ],
+            ],
+            'name' => [
+                'App\\Entity\\Problem',
+                2 => 'name',
+                4 => 'timelimit',
+                6 => 'memlimit',
+                8 => 'outputlimit',
+                10 => 'problemstatementFile',
+                12 => 'multipassLimit',
+            ],
+            'defaultGroup' => [
+                'Problem',
+            ],
+            'members' => [
+                [
+                    'name' => [
+                        $o[2],
+                    ],
+                    'timelimit' => [
+                        $o[4],
+                    ],
+                    'memlimit' => [
+                        $o[6],
+                    ],
+                    'outputlimit' => [
+                        $o[8],
+                    ],
+                    'problemstatementFile' => [
+                        $o[10],
+                    ],
+                    'multipassLimit' => [
+                        $o[12],
+                    ],
+                ],
+            ],
+            'properties' => [
+                [
+                    'name' => $o[2],
+                    'timelimit' => $o[4],
+                    'memlimit' => $o[6],
+                    'outputlimit' => $o[8],
+                    'problemstatementFile' => $o[10],
+                    'multipassLimit' => $o[12],
+                ],
+            ],
+            'groups' => [
+                1 => [
+                    'Default',
+                    'Problem',
+                ],
+                3 => [
+                    'Default',
+                    'Problem',
+                ],
+                5 => [
+                    'Default',
+                    'Problem',
+                ],
+                7 => [
+                    'Default',
+                    'Problem',
+                ],
+                9 => [
+                    'Default',
+                    'Problem',
+                ],
+                11 => [
+                    'Default',
+                    'Problem',
+                ],
+                13 => [
+                    'Default',
+                    'Problem',
+                ],
+            ],
+            'fields' => [
+                1 => 'externalid',
+            ],
+            'class' => [
+                2 => 'App\\Entity\\Problem',
+                4 => 'App\\Entity\\Problem',
+                6 => 'App\\Entity\\Problem',
+                8 => 'App\\Entity\\Problem',
+                10 => 'App\\Entity\\Problem',
+                12 => 'App\\Entity\\Problem',
+            ],
+            'property' => [
+                2 => 'name',
+                4 => 'timelimit',
+                6 => 'memlimit',
+                8 => 'outputlimit',
+                10 => 'problemstatementFile',
+                12 => 'multipassLimit',
+            ],
+            'value' => [
+                5 => 0,
+                7 => 0,
+                9 => 0,
+                13 => 0,
+            ],
+        ],
+    ],
+    $o[0],
+    []
+)];

@@ -1,0 +1,53 @@
+<?php //4025920eb1a3b71cf1230352b85a1281
+
+return [PHP_INT_MAX, static fn () => \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['Doctrine\\ORM\\Query\\ParserResult'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Query\\ParserResult')),
+        clone ($p['Doctrine\\ORM\\Query\\Exec\\SingleSelectSqlFinalizer'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Query\\Exec\\SingleSelectSqlFinalizer')),
+        clone ($p['Doctrine\\ORM\\Query\\ResultSetMapping'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Query\\ResultSetMapping')),
+    ],
+    null,
+    [
+        'Doctrine\\ORM\\Query\\Exec\\SingleSelectSqlFinalizer' => [
+            'sql' => [
+                1 => 'SELECT COUNT(j0_.judgingid) AS sclr_0, p1_.probid AS probid_1 FROM judging j0_ INNER JOIN submission s2_ ON j0_.submitid = s2_.submitid INNER JOIN problem p1_ ON s2_.probid = p1_.probid INNER JOIN team t3_ ON s2_.teamid = t3_.teamid INNER JOIN team_category t4_ ON t3_.categoryid = t4_.categoryid WHERE j0_.valid = 1 AND j0_.result IS NOT NULL AND s2_.cid = ? AND s2_.probid IN (?) AND t4_.visible = 1 AND s2_.submittime >= ? AND s2_.submittime < ? GROUP BY s2_.probid',
+            ],
+        ],
+        'stdClass' => [
+            'scalarMappings' => [
+                2 => [
+                    'sclr_0' => 'count',
+                    'probid_1' => 'probid',
+                ],
+            ],
+            'typeMappings' => [
+                2 => [
+                    'sclr_0' => 'integer',
+                    'probid_1' => 'integer',
+                ],
+            ],
+        ],
+    ],
+    $o[0],
+    [
+        [
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'sqlExecutor' => null,
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'sqlFinalizer' => $o[1],
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'resultSetMapping' => $o[2],
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'parameterMappings' => [
+                'contest' => [
+                    0,
+                ],
+                'problems' => [
+                    1,
+                ],
+                'starttime' => [
+                    2,
+                ],
+                'endtime' => [
+                    3,
+                ],
+            ],
+        ],
+    ]
+)];

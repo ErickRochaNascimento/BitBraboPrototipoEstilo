@@ -1,0 +1,109 @@
+<?php //b0b18f0bcabd9c60e6e50f035fb21ae8
+
+return [PHP_INT_MAX, static fn () => \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['Doctrine\\ORM\\Query\\ParserResult'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Query\\ParserResult')),
+        clone ($p['Doctrine\\ORM\\Query\\Exec\\SingleSelectSqlFinalizer'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Query\\Exec\\SingleSelectSqlFinalizer')),
+        clone ($p['Doctrine\\ORM\\Query\\ResultSetMapping'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Query\\ResultSetMapping')),
+    ],
+    null,
+    [
+        'Doctrine\\ORM\\Query\\Exec\\SingleSelectSqlFinalizer' => [
+            'sql' => [
+                1 => 'SELECT t0_.testcaseid AS testcaseid_0, t0_.md5sum_input AS md5sum_input_1, t0_.md5sum_output AS md5sum_output_2, t0_.ranknumber AS ranknumber_3, t0_.description AS description_4, t0_.orig_input_filename AS orig_input_filename_5, t0_.image_type AS image_type_6, t0_.sample AS sample_7, t0_.deleted AS deleted_8, t0_.probid AS probid_9 FROM testcase t0_ WHERE t0_.probid = ?',
+            ],
+        ],
+        'stdClass' => [
+            'aliasMap' => [
+                2 => [
+                    't' => 'App\\Entity\\Testcase',
+                ],
+            ],
+            'fieldMappings' => [
+                2 => [
+                    'testcaseid_0' => 'testcaseid',
+                    'md5sum_input_1' => 'md5sum_input',
+                    'md5sum_output_2' => 'md5sum_output',
+                    'ranknumber_3' => 'ranknumber',
+                    'description_4' => 'description',
+                    'orig_input_filename_5' => 'orig_input_filename',
+                    'image_type_6' => 'image_type',
+                    'sample_7' => 'sample',
+                    'deleted_8' => 'deleted',
+                ],
+            ],
+            'columnAliasMappings' => [
+                2 => [
+                    'App\\Entity\\Testcase' => [
+                        't' => [
+                            'testcaseid' => 'testcaseid_0',
+                            'md5sum_input' => 'md5sum_input_1',
+                            'md5sum_output' => 'md5sum_output_2',
+                            'ranknumber' => 'ranknumber_3',
+                            'description' => 'description_4',
+                            'orig_input_filename' => 'orig_input_filename_5',
+                            'image_type' => 'image_type_6',
+                            'sample' => 'sample_7',
+                            'deleted' => 'deleted_8',
+                        ],
+                    ],
+                ],
+            ],
+            'typeMappings' => [
+                2 => [
+                    'probid_9' => 'integer',
+                ],
+            ],
+            'entityMappings' => [
+                2 => [
+                    't' => null,
+                ],
+            ],
+            'metaMappings' => [
+                2 => [
+                    'probid_9' => 'probid',
+                ],
+            ],
+            'columnOwnerMap' => [
+                2 => [
+                    'testcaseid_0' => 't',
+                    'md5sum_input_1' => 't',
+                    'md5sum_output_2' => 't',
+                    'ranknumber_3' => 't',
+                    'description_4' => 't',
+                    'orig_input_filename_5' => 't',
+                    'image_type_6' => 't',
+                    'sample_7' => 't',
+                    'deleted_8' => 't',
+                    'probid_9' => 't',
+                ],
+            ],
+            'declaringClasses' => [
+                2 => [
+                    'testcaseid_0' => 'App\\Entity\\Testcase',
+                    'md5sum_input_1' => 'App\\Entity\\Testcase',
+                    'md5sum_output_2' => 'App\\Entity\\Testcase',
+                    'ranknumber_3' => 'App\\Entity\\Testcase',
+                    'description_4' => 'App\\Entity\\Testcase',
+                    'orig_input_filename_5' => 'App\\Entity\\Testcase',
+                    'image_type_6' => 'App\\Entity\\Testcase',
+                    'sample_7' => 'App\\Entity\\Testcase',
+                    'deleted_8' => 'App\\Entity\\Testcase',
+                ],
+            ],
+        ],
+    ],
+    $o[0],
+    [
+        [
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'sqlExecutor' => null,
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'sqlFinalizer' => $o[1],
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'resultSetMapping' => $o[2],
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'parameterMappings' => [
+                'problem' => [
+                    0,
+                ],
+            ],
+        ],
+    ]
+)];

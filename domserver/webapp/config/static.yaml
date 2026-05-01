@@ -1,0 +1,15 @@
+# Generated from 'static.yaml.in' on Fri May  1 16:59:45 -03 2026.
+
+parameters:
+    domjudge.version: 9.0.0
+    domjudge.installmethod: git
+    domjudge.bindir: /opt/domjudge/domserver/bin
+    domjudge.etcdir: /opt/domjudge/domserver/etc
+    domjudge.webappdir: /opt/domjudge/domserver/webapp
+    domjudge.libdir: /opt/domjudge/domserver/lib
+    domjudge.sqldir: /opt/domjudge/domserver/sql
+    domjudge.vendordir: /opt/domjudge/domserver/webapp/vendor
+    domjudge.logdir: /opt/domjudge/domserver/log
+    domjudge.rundir: /opt/domjudge/domserver/run
+    domjudge.tmpdir: /opt/domjudge/domserver/tmp
+    domjudge.baseurl: https://example.com/domjudge/

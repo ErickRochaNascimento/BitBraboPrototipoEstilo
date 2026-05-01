@@ -1,0 +1,116 @@
+<?php //038c4eca8f98db5293fe75238723db8c
+
+return [PHP_INT_MAX, static fn () => \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['Doctrine\\ORM\\Query\\ParserResult'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Query\\ParserResult')),
+        clone ($p['Doctrine\\ORM\\Query\\Exec\\SingleSelectSqlFinalizer'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Query\\Exec\\SingleSelectSqlFinalizer')),
+        clone ($p['Doctrine\\ORM\\Query\\ResultSetMapping'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Doctrine\\ORM\\Query\\ResultSetMapping')),
+    ],
+    null,
+    [
+        'Doctrine\\ORM\\Query\\Exec\\SingleSelectSqlFinalizer' => [
+            'sql' => [
+                1 => 'SELECT r0_.points_restricted AS points_restricted_0, r0_.totaltime_restricted AS totaltime_restricted_1, r0_.totalruntime_restricted AS totalruntime_restricted_2, r0_.points_public AS points_public_3, r0_.totaltime_public AS totaltime_public_4, r0_.totalruntime_public AS totalruntime_public_5, r0_.sort_key_public AS sort_key_public_6, r0_.sort_key_restricted AS sort_key_restricted_7, r0_.cid AS cid_8, r0_.teamid AS teamid_9 FROM rankcache r0_ WHERE r0_.cid = ?',
+            ],
+        ],
+        'stdClass' => [
+            'aliasMap' => [
+                2 => [
+                    'r' => 'App\\Entity\\RankCache',
+                ],
+            ],
+            'fieldMappings' => [
+                2 => [
+                    'points_restricted_0' => 'points_restricted',
+                    'totaltime_restricted_1' => 'totaltime_restricted',
+                    'totalruntime_restricted_2' => 'totalruntime_restricted',
+                    'points_public_3' => 'points_public',
+                    'totaltime_public_4' => 'totaltime_public',
+                    'totalruntime_public_5' => 'totalruntime_public',
+                    'sort_key_public_6' => 'sortKeyPublic',
+                    'sort_key_restricted_7' => 'sortKeyRestricted',
+                ],
+            ],
+            'columnAliasMappings' => [
+                2 => [
+                    'App\\Entity\\RankCache' => [
+                        'r' => [
+                            'points_restricted' => 'points_restricted_0',
+                            'totaltime_restricted' => 'totaltime_restricted_1',
+                            'totalruntime_restricted' => 'totalruntime_restricted_2',
+                            'points_public' => 'points_public_3',
+                            'totaltime_public' => 'totaltime_public_4',
+                            'totalruntime_public' => 'totalruntime_public_5',
+                            'sortKeyPublic' => 'sort_key_public_6',
+                            'sortKeyRestricted' => 'sort_key_restricted_7',
+                        ],
+                    ],
+                ],
+            ],
+            'typeMappings' => [
+                2 => [
+                    'cid_8' => 'integer',
+                    'teamid_9' => 'integer',
+                ],
+            ],
+            'entityMappings' => [
+                2 => [
+                    'r' => null,
+                ],
+            ],
+            'metaMappings' => [
+                2 => [
+                    'cid_8' => 'cid',
+                    'teamid_9' => 'teamid',
+                ],
+            ],
+            'columnOwnerMap' => [
+                2 => [
+                    'points_restricted_0' => 'r',
+                    'totaltime_restricted_1' => 'r',
+                    'totalruntime_restricted_2' => 'r',
+                    'points_public_3' => 'r',
+                    'totaltime_public_4' => 'r',
+                    'totalruntime_public_5' => 'r',
+                    'sort_key_public_6' => 'r',
+                    'sort_key_restricted_7' => 'r',
+                    'cid_8' => 'r',
+                    'teamid_9' => 'r',
+                ],
+            ],
+            'declaringClasses' => [
+                2 => [
+                    'points_restricted_0' => 'App\\Entity\\RankCache',
+                    'totaltime_restricted_1' => 'App\\Entity\\RankCache',
+                    'totalruntime_restricted_2' => 'App\\Entity\\RankCache',
+                    'points_public_3' => 'App\\Entity\\RankCache',
+                    'totaltime_public_4' => 'App\\Entity\\RankCache',
+                    'totalruntime_public_5' => 'App\\Entity\\RankCache',
+                    'sort_key_public_6' => 'App\\Entity\\RankCache',
+                    'sort_key_restricted_7' => 'App\\Entity\\RankCache',
+                ],
+            ],
+            'isIdentifierColumn' => [
+                2 => [
+                    'r' => [
+                        'cid_8' => true,
+                        'teamid_9' => true,
+                    ],
+                ],
+            ],
+        ],
+    ],
+    $o[0],
+    [
+        [
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'sqlExecutor' => null,
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'sqlFinalizer' => $o[1],
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'resultSetMapping' => $o[2],
+            "\0".'Doctrine\\ORM\\Query\\ParserResult'."\0".'parameterMappings' => [
+                'contest' => [
+                    0,
+                ],
+            ],
+        ],
+    ]
+)];

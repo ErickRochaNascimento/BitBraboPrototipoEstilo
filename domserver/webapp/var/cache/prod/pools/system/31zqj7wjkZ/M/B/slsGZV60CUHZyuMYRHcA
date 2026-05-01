@@ -1,0 +1,404 @@
+<?php //App.Entity.Contest
+
+return [PHP_INT_MAX, static fn () => \Symfony\Component\VarExporter\Internal\Hydrator::hydrate(
+    $o = [
+        (($f = &\Symfony\Component\VarExporter\Internal\Registry::$factories)['Symfony\\Component\\Validator\\Mapping\\ClassMetadata'] ?? \Symfony\Component\VarExporter\Internal\Registry::f('Symfony\\Component\\Validator\\Mapping\\ClassMetadata'))(),
+        clone (($p = &\Symfony\Component\VarExporter\Internal\Registry::$prototypes)['Symfony\\Bridge\\Doctrine\\Validator\\Constraints\\UniqueEntity'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Symfony\\Bridge\\Doctrine\\Validator\\Constraints\\UniqueEntity')),
+        clone $p['Symfony\\Bridge\\Doctrine\\Validator\\Constraints\\UniqueEntity'],
+        clone ($p['Symfony\\Component\\Validator\\Constraints\\Callback'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Symfony\\Component\\Validator\\Constraints\\Callback')),
+        ($f['Symfony\\Component\\Validator\\Mapping\\PropertyMetadata'] ?? \Symfony\Component\VarExporter\Internal\Registry::f('Symfony\\Component\\Validator\\Mapping\\PropertyMetadata'))(),
+        clone ($p['Symfony\\Component\\Validator\\Constraints\\NotBlank'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Symfony\\Component\\Validator\\Constraints\\NotBlank')),
+        $f['Symfony\\Component\\Validator\\Mapping\\PropertyMetadata'](),
+        clone $p['Symfony\\Component\\Validator\\Constraints\\NotBlank'],
+        clone ($p['App\\Validator\\Constraints\\Identifier'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('App\\Validator\\Constraints\\Identifier')),
+        $f['Symfony\\Component\\Validator\\Mapping\\PropertyMetadata'](),
+        clone ($p['App\\Validator\\Constraints\\TimeString'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('App\\Validator\\Constraints\\TimeString')),
+        $f['Symfony\\Component\\Validator\\Mapping\\PropertyMetadata'](),
+        clone $p['App\\Validator\\Constraints\\TimeString'],
+        $f['Symfony\\Component\\Validator\\Mapping\\PropertyMetadata'](),
+        clone $p['App\\Validator\\Constraints\\TimeString'],
+        $f['Symfony\\Component\\Validator\\Mapping\\PropertyMetadata'](),
+        clone $p['App\\Validator\\Constraints\\TimeString'],
+        $f['Symfony\\Component\\Validator\\Mapping\\PropertyMetadata'](),
+        clone $p['App\\Validator\\Constraints\\TimeString'],
+        $f['Symfony\\Component\\Validator\\Mapping\\PropertyMetadata'](),
+        clone $p['App\\Validator\\Constraints\\TimeString'],
+        $f['Symfony\\Component\\Validator\\Mapping\\PropertyMetadata'](),
+        clone ($p['Symfony\\Component\\Validator\\Constraints\\File'] ?? \Symfony\Component\VarExporter\Internal\Registry::p('Symfony\\Component\\Validator\\Constraints\\File')),
+        $f['Symfony\\Component\\Validator\\Mapping\\PropertyMetadata'](),
+        clone $p['Symfony\\Component\\Validator\\Constraints\\File'],
+        $f['Symfony\\Component\\Validator\\Mapping\\PropertyMetadata'](),
+        $f['Symfony\\Component\\Validator\\Mapping\\PropertyMetadata'](),
+        $f['Symfony\\Component\\Validator\\Mapping\\PropertyMetadata'](),
+    ],
+    null,
+    [
+        'stdClass' => [
+            'constraints' => [
+                [
+                    $o[1],
+                    $o[2],
+                    $o[3],
+                ],
+                4 => [
+                    $o[5],
+                ],
+                6 => [
+                    $o[7],
+                    $o[8],
+                ],
+                9 => [
+                    $o[10],
+                ],
+                11 => [
+                    $o[12],
+                ],
+                13 => [
+                    $o[14],
+                ],
+                15 => [
+                    $o[16],
+                ],
+                17 => [
+                    $o[18],
+                ],
+                19 => [
+                    $o[20],
+                ],
+                21 => [
+                    $o[22],
+                ],
+                23 => [
+                    $o[24],
+                ],
+            ],
+            'constraintsByGroup' => [
+                [
+                    'Default' => [
+                        $o[1],
+                        $o[2],
+                        $o[3],
+                    ],
+                    'Contest' => [
+                        $o[1],
+                        $o[2],
+                        $o[3],
+                    ],
+                ],
+                4 => [
+                    'Default' => [
+                        $o[5],
+                    ],
+                    'Contest' => [
+                        $o[5],
+                    ],
+                ],
+                6 => [
+                    'Default' => [
+                        $o[7],
+                        $o[8],
+                    ],
+                    'Contest' => [
+                        $o[7],
+                        $o[8],
+                    ],
+                ],
+                9 => [
+                    'Default' => [
+                        $o[10],
+                    ],
+                    'Contest' => [
+                        $o[10],
+                    ],
+                ],
+                11 => [
+                    'Default' => [
+                        $o[12],
+                    ],
+                    'Contest' => [
+                        $o[12],
+                    ],
+                ],
+                13 => [
+                    'Default' => [
+                        $o[14],
+                    ],
+                    'Contest' => [
+                        $o[14],
+                    ],
+                ],
+                15 => [
+                    'Default' => [
+                        $o[16],
+                    ],
+                    'Contest' => [
+                        $o[16],
+                    ],
+                ],
+                17 => [
+                    'Default' => [
+                        $o[18],
+                    ],
+                    'Contest' => [
+                        $o[18],
+                    ],
+                ],
+                19 => [
+                    'Default' => [
+                        $o[20],
+                    ],
+                    'Contest' => [
+                        $o[20],
+                    ],
+                ],
+                21 => [
+                    'Default' => [
+                        $o[22],
+                    ],
+                    'Contest' => [
+                        $o[22],
+                    ],
+                ],
+                23 => [
+                    'Default' => [
+                        $o[24],
+                    ],
+                    'Contest' => [
+                        $o[24],
+                    ],
+                ],
+            ],
+            'name' => [
+                'App\\Entity\\Contest',
+                4 => 'name',
+                6 => 'shortname',
+                9 => 'activatetimeString',
+                11 => 'starttimeString',
+                13 => 'freezetimeString',
+                15 => 'endtimeString',
+                17 => 'unfreezetimeString',
+                19 => 'deactivatetimeString',
+                21 => 'bannerFile',
+                23 => 'contestProblemsetFile',
+                25 => 'problems',
+                'removedIntervals',
+                'externalContestSources',
+            ],
+            'defaultGroup' => [
+                'Contest',
+            ],
+            'members' => [
+                [
+                    'name' => [
+                        $o[4],
+                    ],
+                    'shortname' => [
+                        $o[6],
+                    ],
+                    'activatetimeString' => [
+                        $o[9],
+                    ],
+                    'starttimeString' => [
+                        $o[11],
+                    ],
+                    'freezetimeString' => [
+                        $o[13],
+                    ],
+                    'endtimeString' => [
+                        $o[15],
+                    ],
+                    'unfreezetimeString' => [
+                        $o[17],
+                    ],
+                    'deactivatetimeString' => [
+                        $o[19],
+                    ],
+                    'bannerFile' => [
+                        $o[21],
+                    ],
+                    'contestProblemsetFile' => [
+                        $o[23],
+                    ],
+                    'problems' => [
+                        $o[25],
+                    ],
+                    'removedIntervals' => [
+                        $o[26],
+                    ],
+                    'externalContestSources' => [
+                        $o[27],
+                    ],
+                ],
+            ],
+            'properties' => [
+                [
+                    'name' => $o[4],
+                    'shortname' => $o[6],
+                    'activatetimeString' => $o[9],
+                    'starttimeString' => $o[11],
+                    'freezetimeString' => $o[13],
+                    'endtimeString' => $o[15],
+                    'unfreezetimeString' => $o[17],
+                    'deactivatetimeString' => $o[19],
+                    'bannerFile' => $o[21],
+                    'contestProblemsetFile' => $o[23],
+                    'problems' => $o[25],
+                    'removedIntervals' => $o[26],
+                    'externalContestSources' => $o[27],
+                ],
+            ],
+            'groups' => [
+                1 => [
+                    'Default',
+                    'Contest',
+                ],
+                [
+                    'Default',
+                    'Contest',
+                ],
+                [
+                    'Default',
+                    'Contest',
+                ],
+                5 => [
+                    'Default',
+                    'Contest',
+                ],
+                7 => [
+                    'Default',
+                    'Contest',
+                ],
+                [
+                    'Default',
+                    'Contest',
+                ],
+                10 => [
+                    'Default',
+                    'Contest',
+                ],
+                12 => [
+                    'Default',
+                    'Contest',
+                ],
+                14 => [
+                    'Default',
+                    'Contest',
+                ],
+                16 => [
+                    'Default',
+                    'Contest',
+                ],
+                18 => [
+                    'Default',
+                    'Contest',
+                ],
+                20 => [
+                    'Default',
+                    'Contest',
+                ],
+                22 => [
+                    'Default',
+                    'Contest',
+                ],
+                24 => [
+                    'Default',
+                    'Contest',
+                ],
+            ],
+            'fields' => [
+                1 => 'shortname',
+                'externalid',
+            ],
+            'callback' => [
+                3 => 'validate',
+            ],
+            'class' => [
+                4 => 'App\\Entity\\Contest',
+                6 => 'App\\Entity\\Contest',
+                9 => 'App\\Entity\\Contest',
+                11 => 'App\\Entity\\Contest',
+                13 => 'App\\Entity\\Contest',
+                15 => 'App\\Entity\\Contest',
+                17 => 'App\\Entity\\Contest',
+                19 => 'App\\Entity\\Contest',
+                21 => 'App\\Entity\\Contest',
+                23 => 'App\\Entity\\Contest',
+                25 => 'App\\Entity\\Contest',
+                'App\\Entity\\Contest',
+                'App\\Entity\\Contest',
+            ],
+            'property' => [
+                4 => 'name',
+                6 => 'shortname',
+                9 => 'activatetimeString',
+                11 => 'starttimeString',
+                13 => 'freezetimeString',
+                15 => 'endtimeString',
+                17 => 'unfreezetimeString',
+                19 => 'deactivatetimeString',
+                21 => 'bannerFile',
+                23 => 'contestProblemsetFile',
+                25 => 'problems',
+                'removedIntervals',
+                'externalContestSources',
+            ],
+            'message' => [
+                8 => 'Only alphanumeric characters and ._- are allowed',
+            ],
+            'allowRelative' => [
+                10 => true,
+                12 => false,
+                14 => true,
+                16 => true,
+                18 => true,
+                20 => true,
+            ],
+            'relativeIsPositive' => [
+                10 => false,
+                12 => true,
+                14 => true,
+                16 => true,
+                18 => true,
+                20 => true,
+            ],
+            'absoluteMessage' => [
+                10 => 'Only absolute time strings are allowed',
+                12 => 'Only absolute time strings are allowed',
+                14 => 'Only absolute time strings are allowed',
+                16 => 'Only absolute time strings are allowed',
+                18 => 'Only absolute time strings are allowed',
+                20 => 'Only absolute time strings are allowed',
+            ],
+            'absoluteRelativeMessage' => [
+                10 => 'Only absolute or relative time strings are allowed',
+                12 => 'Only absolute or relative time strings are allowed',
+                14 => 'Only absolute or relative time strings are allowed',
+                16 => 'Only absolute or relative time strings are allowed',
+                18 => 'Only absolute or relative time strings are allowed',
+                20 => 'Only absolute or relative time strings are allowed',
+            ],
+            'mimeTypes' => [
+                22 => [
+                    'image/png',
+                    'image/jpeg',
+                    'image/svg+xml',
+                ],
+            ],
+            'mimeTypesMessage' => [
+                22 => 'Only PNG\'s, JPG\'s and SVG\'s are allowed',
+            ],
+            'cascadingStrategy' => [
+                25 => 2,
+                2,
+                2,
+            ],
+            'traversalStrategy' => [
+                25 => 1,
+                1,
+                1,
+            ],
+        ],
+    ],
+    $o[0],
+    []
+)];
