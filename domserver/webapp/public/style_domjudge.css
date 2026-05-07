@@ -10,12 +10,15 @@
 .btn-primary {
     background-color: #0072ed;
 }
+
 .btn-success {
     background: #0a8927;
 }
-.card-body > ul > li > a {
+
+.card-body>ul>li>a {
     color: #0072ed;
 }
+
 /** WCAG fixes end **/
 
 body {
@@ -39,15 +42,15 @@ body.static {
 }
 
 .flex-pass,
-.flex-pass > form {
-  display: flex;
-  flex-direction: column;
-  flex: 1;
+.flex-pass>form {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
 }
 
 /* Override the bootstrap active tab to be flex instead of block by a more specific selector. */
 .fill-height .flex-pass.tab-pane.active {
-  display: flex;
+    display: flex;
 }
 
 /* menu */
@@ -56,7 +59,8 @@ body.static {
 }
 
 #djlogo {
-    width: 93px; height: 196px;
+    width: 93px;
+    height: 196px;
 }
 
 a {
@@ -67,11 +71,14 @@ a {
 .submitform {
     max-width: 450px;
 }
+
 .clarificationform {
     max-width: 800px;
 }
 
-.disabled, .dropdown-disabled, .disabled td {
+.disabled,
+.dropdown-disabled,
+.disabled td {
     color: silver !important;
 }
 
@@ -79,11 +86,15 @@ a {
     font-weight: bold;
 }
 
-.data-table .ignore, table td.ignore {
+.data-table .ignore,
+table td.ignore {
     text-decoration: line-through;
 }
 
-.probid, .langid { font-variant: small-caps; }
+.probid,
+.langid {
+    font-variant: small-caps;
+}
 
 .badge-testcase {
     width: 20px;
@@ -118,6 +129,7 @@ a {
     background: transparent;
     width: 100%;
 }
+
 .tc-seg {
     flex: 0 0 var(--tc-seg-width);
     height: var(--tc-seg-height);
@@ -125,9 +137,11 @@ a {
     cursor: default;
     transition: opacity 0.15s;
 }
+
 .tc-seg:hover {
     opacity: 0.75;
 }
+
 .tc-sep {
     flex: 0 0 2px;
     height: var(--tc-sep-height);
@@ -135,8 +149,15 @@ a {
     margin: 0 3px;
     border-radius: 1px;
 }
-.tc-correct { background-color: var(--tc-color-correct); }
-.tc-incorrect { background-color: var(--tc-color-incorrect); }
+
+.tc-correct {
+    background-color: var(--tc-color-correct);
+}
+
+.tc-incorrect {
+    background-color: var(--tc-color-incorrect);
+}
+
 /* Verdict-specific bar segment colors - currently all red */
 /*
 .tc-r-timelimit { background-color: #e67e22; }
@@ -145,24 +166,57 @@ a {
 .tc-r-output-limit { background-color: #0d8a8a; }
 .tc-r-no-output { background-color: #0d8a8a; }
 */
-.tc-running { background-color: var(--tc-color-running); }
-.tc-pending { background-color: var(--tc-color-pending); }
-.tc-pending-done { background-color: var(--tc-color-pending-done); }
-.tc-invalid { background-color: var(--tc-color-pending); }
+.tc-running {
+    background-color: var(--tc-color-running);
+}
+
+.tc-pending {
+    background-color: var(--tc-color-pending);
+}
+
+.tc-pending-done {
+    background-color: var(--tc-color-pending-done);
+}
+
+.tc-invalid {
+    background-color: var(--tc-color-pending);
+}
 
 .sol {
     font-weight: bold;
     font-variant: small-caps;
 }
 
-.sol_correct, .compile-successful     { color: green;  }
-.sol_incorrect, .compile-unsuccessful { color: red;    }
-.sol_queued       { color: gray;   }
-.sol_internal     { color: #dee2e6; }
+.sol_correct,
+.compile-successful {
+    color: green;
+}
 
-.judgetime      { font-size: smaller; font-style: italic; }
-.testcases_prev { font-size: xx-small; }
-.prevsubmit     { color: #696969; }
+.sol_incorrect,
+.compile-unsuccessful {
+    color: red;
+}
+
+.sol_queued {
+    color: gray;
+}
+
+.sol_internal {
+    color: #dee2e6;
+}
+
+.judgetime {
+    font-size: smaller;
+    font-style: italic;
+}
+
+.testcases_prev {
+    font-size: xx-small;
+}
+
+.prevsubmit {
+    color: #696969;
+}
 
 .output_text {
     border-top: 1px dotted #c0c0c0;
@@ -189,20 +243,30 @@ kbd {
     color: black;
 }
 
-.teamid { font-family: monospace; }
-.filename, .hostname { font-family: monospace; }
+.teamid {
+    font-family: monospace;
+}
+
+.filename,
+.hostname {
+    font-family: monospace;
+}
 
 .nodata {
     color: #767676;
     font-style: italic;
 }
 
-a.collapse-link { color: black; text-decoration: none; }
+a.collapse-link {
+    color: black;
+    text-decoration: none;
+}
 
 table.lcsdiff {
     border-spacing: 0;
     border-collapse: collapse;
 }
+
 table.lcsdiff td.linenr {
     background-color: darkgray;
     text-align: right;
@@ -214,6 +278,7 @@ ins {
     background: #dfd;
     text-decoration: none;
 }
+
 del {
     background: #fdd;
     text-decoration: none;
@@ -239,59 +304,77 @@ del {
 }
 
 #lastmod {
-    position: absolute; right: 1ex; margin-top: 1em;
+    position: absolute;
+    right: 1ex;
+    margin-top: 1em;
 }
-#lastmod, #lastmod a {
+
+#lastmod,
+#lastmod a {
     font-size: x-small;
     color: gray;
     text-align: right;
 }
 
-.center { margin: 0 auto; }
+.center {
+    margin: 0 auto;
+}
 
 .scoreboard {
     border-collapse: collapse;
     clear: both;
 }
+
 .scoreboard td {
     font-size: small;
     vertical-align: middle;
     text-align: center;
 }
+
 .scoreboard td div {
     width: 4em;
     font-size: 120%;
     display: inline-block;
 }
+
 .scoreboard td div span {
     font-weight: normal;
     font-size: 70%;
     display: block;
 }
+
 .scoreboard tr {
     border-bottom: 1px solid black;
     height: 42px;
 }
-.scoreboard td, .scoreboard th {
-    border-right: 1px solid silver;
+
+.scoreboard td,
+.scoreboard th {
+    /*border-right: 1px solid silver;*/
     padding: 0;
 }
-.scoreboard td.no-border, .scoreboard th.no-border {
+
+.scoreboard td.no-border,
+.scoreboard th.no-border {
     border: none;
 }
+
 .scoreboard td.heart {
     padding-left: 0.5rem;
     padding-right: 0.5rem;
 }
+
 .scoreboard td.rank {
     padding-left: 0.3em;
     padding-right: 0.3em;
 }
+
 .scoreboard td.score_cell {
     min-width: 4.2em;
     border-right: none;
     position: relative;
 }
+
 .scoreboard a {
     display: block;
     padding: 2px 1px 2px 1px;
@@ -307,6 +390,7 @@ del {
     text-overflow: ellipsis;
     white-space: nowrap;
 }
+
 .forceWidth {
     position: relative;
     display: block;
@@ -327,13 +411,24 @@ del {
     right: 0;
     bottom: 0;
 }
-.scoreboard .scoreaf { white-space: nowrap; border: 0; padding-left: 2px; text-align: center; }
-.scoreboard .scoreaf img { vertical-align: middle; }
+
+.scoreboard .scoreaf {
+    white-space: nowrap;
+    border: 0;
+    padding-left: 2px;
+    text-align: center;
+}
+
+.scoreboard .scoreaf img {
+    vertical-align: middle;
+}
+
 .mobile-scoreboard .countryflag {
     height: 1rem;
     width: 1.33rem;
     border-radius: 0.1875rem;
 }
+
 .univ {
     font-size: 80%;
     font-weight: normal;
@@ -351,10 +446,10 @@ img.affiliation-logo {
     border-bottom: 2px solid black;
     white-space: nowrap;
 }
+
 .scoreheader th {
     text-align: center;
-    box-shadow: -1px 0 0 0 silver inset,
-                0 2px 0 0 black;
+    box-shadow: none;
     border: none;
     background: var(--background-color);
     position: sticky;
@@ -370,10 +465,21 @@ img.affiliation-logo {
     padding-right: 3pt;
 }
 
-.score_correct             { background: #60e760; }
-.score_correct.score_first { background: #1daa1d; }
-.score_incorrect           { background: #e87272; }
-.score_pending             { background: #6666ff; }
+.score_correct {
+    background: #60e760;
+}
+
+.score_correct.score_first {
+    background: #1daa1d;
+}
+
+.score_incorrect {
+    background: #e87272;
+}
+
+.score_pending {
+    background: #6666ff;
+}
 
 /* Progress bar showing score position within problem range */
 .scoreboard td div.score-range-bar {
@@ -389,6 +495,7 @@ img.affiliation-logo {
     display: block;
     font-size: inherit;
 }
+
 .score-range-bar .score-range-fill {
     width: 0;
     height: 100%;
@@ -397,24 +504,57 @@ img.affiliation-logo {
     display: block;
 }
 
-.gold-medal   { color: #eec710 }
-.silver-medal { color: #aaa }
-.bronze-medal { color: #c08e55 }
+.gold-medal {
+    color: #eec710
+}
 
-#scoresolv,#scoretotal,#scoresolvmobile,#scoretotalmobile { width: 2.5em; }
-.scorenc,.scorett,.scorepl { text-align: center; width: 2ex; }
-.scorenc { font-weight: bold; }
-td.scorenc { border-color: silver; border-right: 0; }
+.silver-medal {
+    color: #aaa
+}
 
-.scoreprob { width: 3.0em; vertical-align: middle; }
-.scoreaffil { text-align: center; }
+.bronze-medal {
+    color: #c08e55
+}
+
+#scoresolv,
+#scoretotal,
+#scoresolvmobile,
+#scoretotalmobile {
+    width: 2.5em;
+}
+
+.scorenc,
+.scorett,
+.scorepl {
+    text-align: center;
+    width: 2ex;
+}
+
+.scorenc {
+    font-weight: bold;
+}
+
+/*td.scorenc {
+    border-color: silver;
+    border-right: 0;
+}*/
+
+.scoreprob {
+    width: 3.0em;
+    vertical-align: middle;
+}
+
+.scoreaffil {
+    text-align: center;
+}
 
 .scoresummary {
     border-top: 2px solid black;
     border-bottom: none;
     font-variant: small-caps;
 }
-.scorethisisme  {
+
+.scorethisisme {
     background: #ffff99;
 }
 
@@ -423,25 +563,32 @@ td.scorenc { border-color: silver; border-right: 0; }
     vertical-align: top;
 }
 
-.scorelegend td, .scorelegend th {
+.scorelegend td,
+.scorelegend th {
     text-align: center;
     width: 25ex;
 }
 
-#teamscoresummary { margin-top: 2.5em; }
+#teamscoresummary {
+    margin-top: 2.5em;
+}
 
 /* between different sortorder-categories, print a thick line */
-.sortorderswitch { border-top: 2px solid black; }
+.sortorderswitch {
+    border-top: 2px solid black;
+}
 
 .filterbox {
     margin-left: 1rem;
     margin-right: 1rem;
 }
+
 .filterbox label {
     font-size: smaller;
     color: gray;
     margin: 0 0 0 1rem;
 }
+
 .filterbox .form-control {
     width: auto;
 }
@@ -482,7 +629,8 @@ table.rejudgetable td {
     padding: .5rem;
 }
 
-table.rejudgetable td, table.rejudgetable th {
+table.rejudgetable td,
+table.rejudgetable th {
     padding: .5rem;
     border: .4rem white solid;
     font-weight: normal;
@@ -502,6 +650,7 @@ table.rejudgetable td.changed {
 table.rejudgetable td.changed a {
     color: #dc2626;
 }
+
 table.rejudgetable td.identical {
     background-color: #15ad3d10;
     color: #15803d;
@@ -511,11 +660,14 @@ table.rejudgetable td.zero {
     color: gray;
 }
 
-tr.ignore td, td.ignore, span.ignore {
+tr.ignore td,
+td.ignore,
+span.ignore {
     text-decoration: line-through;
 }
 
-.clarification-subject-form, .clarification-queue-form {
+.clarification-subject-form,
+.clarification-queue-form {
     display: none;
 }
 
@@ -531,6 +683,7 @@ tr.ignore td, td.ignore, span.ignore {
 .card-header .fa {
     transition: .5s transform ease-in-out;
 }
+
 .card-header .collapsed .fa {
     transform: rotate(90deg);
 }
@@ -550,7 +703,9 @@ tr.ignore td, td.ignore, span.ignore {
     border: 1px solid black;
 }
 
-.problem-list h2, .problem-list h3, .problem-list h4 {
+.problem-list h2,
+.problem-list h3,
+.problem-list h4 {
     text-align: center !important;
 }
 
@@ -569,9 +724,11 @@ tr.ignore td, td.ignore, span.ignore {
 #teamwelcome {
     padding-top: 3rem;
 }
+
 #teamwelcometeam {
     font-weight: bold;
 }
+
 #contestnotstarted {
     color: silver;
     margin-top: .2ex;
@@ -790,7 +947,8 @@ blockquote {
     margin-right: 1.5em;
 }
 
-.category-best, .category-badge {
+.category-best,
+.category-badge {
     margin-right: 0.5em;
     font-weight: normal;
 }
@@ -815,7 +973,8 @@ blockquote {
     margin-left: auto;
 }
 
-.lasttcruns, .lastresult {
+.lasttcruns,
+.lastresult {
     opacity: 0.5;
 }
 
@@ -871,18 +1030,19 @@ blockquote {
     border-top: 2px solid;
     border-color: firebrick;
 
-    -webkit-transform:rotate(-35deg);
-    -moz-transform:rotate(-35deg);
-    -ms-transform:rotate(-35deg);
-    -o-transform:rotate(-35deg);
-    transform:rotate(-35deg);
+    -webkit-transform: rotate(-35deg);
+    -moz-transform: rotate(-35deg);
+    -ms-transform: rotate(-35deg);
+    -o-transform: rotate(-35deg);
+    transform: rotate(-35deg);
 }
 
 .editor {
     border: 1px solid grey;
     flex: 1;
     height: 0;
-    min-height: 100px; /* Prefer a double scrollbar over not displaying code at all */
+    min-height: 100px;
+    /* Prefer a double scrollbar over not displaying code at all */
     width: 100%;
     overflow: hidden;
 }
@@ -989,13 +1149,15 @@ blockquote {
 .terminal-command {
     margin-bottom: 0.5rem;
     display: block;
-    color: #268bd2; /* Solarized Blue */
+    color: #268bd2;
+    /* Solarized Blue */
     font-weight: bold;
 }
 
 .terminal-command::before {
     content: "$ ";
-    color: #859900; /* Solarized Green */
+    color: #859900;
+    /* Solarized Green */
 }
 
 .terminal-output {
@@ -1005,57 +1167,165 @@ blockquote {
 }
 
 .terminal-warning {
-    color: #cb4b16; /* Solarized Orange */
+    color: #cb4b16;
+    /* Solarized Orange */
     font-weight: bold;
 }
 
 :root {
-    --primary-color: #00106b;
+    /* Cores */
+    --primary-blue: #086CB8;
     --primary-hover: #065a9a;
+    --bg-gray: #fdfdfd;
+    /* Cinza quase branco do HackerRank */
+    --card-border: #e0e0e0;
+    /* Cinza das bordas */
+    --text-dark: #333333;
 
-    --a-color: #065a9a; 
-    
-    --main-padding: 12px;
-    --main-margin: 15px;
-    --border-radius: 6px;
+    /* Layout */
+    --radius: 12px;
+    /* Bordas arredondadas como no exemplo */
+    --padding-card: 24px;
 }
 
+body {
+    background-color: var(--bg-gray) !important;
+    color: var(--text-dark);
+    font-family: 'Inter', sans-serif;
+    /* Se puder usar uma fonte sans-serif moderna */
+}
+
+/* Navbar Superior */
 .navbar {
-    background-color: var(--primary-color) !important;
+    background-color: #212121 !important;
+    /* Cinza bem escuro quase preto */
 }
 
-.btn-primary, .btn-success {
-    background-color: var(--primary-color) !important;
-    border-color: var(--primary-color) !important;
-    padding: 8px 20px !important; 
-    border-radius: var(--border-radius) !important;
+.navbar-brand,
+.nav-link {
+    color: var(--primary-blue) !important;
+    font-weight: 500;
 }
 
-.btn-primary:hover, .btn-success:hover {
+.nav-link:hover{
+    border-bottom: solid 1px;
+    border-color: #00f7ff;
+}
+
+#notify_enable:hover, btn btn-info btn-sm me-2{
+      border-bottom: none;
+    border-color: none;
+}
+
+.btn:hover, .btn-success:hover, .btn-sm:hover{
+   border-bottom: none;
+    border-color: none;
+}
+
+/* Container das seções */
+.col-md-6,
+.card {
+    background: white !important;
+    border: 1px solid var(--card-border) !important;
+    border-radius: var(--radius) !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+    /* Sombra bem leve */
+    padding: var(--padding-card) !important;
+    margin-bottom: 20px;
+}
+
+/* Cabeçalhos das seções (ex: "Submissions") */
+.card-header,
+h3 {
+    background: transparent !important;
+    border-bottom: none !important;
+    color: var(--primary-blue);
+    /* Título em azul */
+    font-weight: bold;
+    text-transform: none;
+}
+
+/* Botão Principal (Submit/Request) */
+.btn-success,
+.btn-primary,
+#request_clarification {
+    background-color: var(--primary-blue) !important;
+    border: none !important;
+    border-radius: 8px !important;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+.btn-success:hover {
     background-color: var(--primary-hover) !important;
 }
 
-.card {
-    border-radius: var(--border-radius);
+/* Badges de Problemas (L0Q1, L0Q2) */
+.badge-info,
+.badge-primary {
+    background-color: var(--primary-blue) !important;
+    border-radius: 4px !important;
+    padding: 5px 10px !important;
+}
+
+/* Seleciona a tabela principal */
+table.table {
+    border-collapse: separate !important;
+    /* Obrigatório para o border-radius funcionar */
+    border-spacing: 0;
+    border: 1px solid var(--card-border) !important;
+    border-radius: var(--radius) !important;
+    /* Usa a variável de 12px que criámos */
+    overflow: hidden;
+    /* Garante que o conteúdo não saia pelas bordas arredondadas */
+    background-color: white;
     margin-bottom: var(--main-margin);
 }
 
-
-
-
-.navbar-nav .nav-link {
-    color: var(--a-color) !important;
-    font-weight: 500; 
-    padding-left: 15px !important;
-    padding-right: 15px !important;
+/* Arredonda os cantos superiores (no cabeçalho) */
+table.table thead th:first-child {
+    border-top-left-radius: var(--radius);
 }
 
-.navbar-nav .nav-link:hover {
-    color: #e0e0e0 !important; 
-    text-decoration: none; 
+table.table thead th:last-child {
+    border-top-right-radius: var(--radius);
 }
 
-.navbar-nav .nav-item.active .nav-link {
-    color: #ffffff !important;
-    font-weight: bold;
+/* Arredonda os cantos inferiores (na última linha) */
+table.table tbody tr:last-child td:first-child {
+    border-bottom-left-radius: var(--radius);
+}
+
+table.table tbody tr:last-child td:last-child {
+    border-bottom-right-radius: var(--radius);
+}
+
+/* Ajuste de padding para as células ficarem mais elegantes */
+table.table th,
+table.table td {
+    padding: 12px 15px !important;
+    border-bottom: 1px solid var(--card-border);
+}
+
+/* Remove a borda da última linha para não ficar "dupla" no fundo */
+table.table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+.scoreheader th,
+.scoreheader td {
+    width: 60px;
+    border: none !important;
+    border-color: transparent !important;
+    outline: none !important;
+    box-shadow: none;
+}
+
+/* Remove a borda preta de fora e as divisórias internas */
+table.table,
+table.table th,
+table.table td {
+    border: none !important;
+
 }
