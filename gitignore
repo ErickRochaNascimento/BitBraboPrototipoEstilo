@@ -1,0 +1,8 @@
+domserver/tmp/
+domserver/webapp/var/
+domserver/webapp/public/bundles/
+*.log
+
+domserver/etc/*.secret
+domserver/etc/dbpasswords.secret
+domserver/example_problems/

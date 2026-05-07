@@ -16,7 +16,7 @@ if (!\class_exists(App_KernelProdContainer::class, false)) {
 
 return new \ContainerLurx1vl\App_KernelProdContainer([
     'container.build_hash' => 'Lurx1vl',
-    'container.build_id' => 'f20a7a17',
-    'container.build_time' => 1777665707,
+    'container.build_id' => 'd125d4cd',
+    'container.build_time' => 1778127254,
     'container.runtime_mode' => \in_array(\PHP_SAPI, ['cli', 'phpdbg', 'embed'], true) ? 'web=0' : 'web=1',
 ], __DIR__.\DIRECTORY_SEPARATOR.'ContainerLurx1vl');

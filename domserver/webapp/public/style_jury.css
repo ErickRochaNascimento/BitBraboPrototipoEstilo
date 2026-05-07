@@ -24,9 +24,7 @@ h1 {
 
 .testcases td {
     vertical-align: middle;
-    padding: 3px;
-    padding-left: 5px;
-    padding-right: 5px;
+    padding: 3px 5px;
 }
 .testcases_prev { font-size: xx-small; }
 tr.summary td { border-top: 1px solid black; }
@@ -34,8 +32,6 @@ tr.summary td { border-top: 1px solid black; }
 .testrank {
     text-align: center;
 }
-
-
 
 .testsample {
     text-align: center;
@@ -60,6 +56,33 @@ tr.summary td { border-top: 1px solid black; }
 #djlogo {
     position: absolute; right: 1ex;
     width: 93px; height: 196px;
+}
+
+.dj-dashboard {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.dj-tile {
+    transition: background-color 0.15s, box-shadow 0.15s;
+    color: inherit;
+    border: 1px solid #dee2e6;
+    background-color: #fff;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+.dj-tile:hover {
+    background-color: #f8f9fa;
+    box-shadow: 0 2px 4px rgba(0,0,0,.1);
+    color: inherit;
+}
+.dj-tile i.fa-2x {
+    width: 100%;
 }
 
 a.collapse { color: black; text-decoration: none; }
@@ -121,7 +144,8 @@ div.submissions-filter ul.token-input-list {
 
 .data-table  td.testcase-results {
     white-space: normal;
-    word-wrap: break-word;
+    min-width: 400px;
+    width: 100%;
 }
 
 .has_tooltip {
@@ -171,6 +195,55 @@ div.submission-summary > span {
     font-size: 22px;
 }
 
+/* Contest form styles */
+.contest-form-section-header td {
+    background-color: #e9ecef !important;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #495057;
+    padding: 0.5rem 0.3rem !important;
+    border-bottom: 2px solid #dee2e6;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+}
+.contest-form-section-header td i {
+    color: #6c757d;
+    width: 1.25em;
+    text-align: center;
+}
+.contest-fields-table th {
+    vertical-align: top;
+    padding-top: 0.6rem;
+    white-space: nowrap;
+    width: 1%;
+}
+.contest-fields-table td {
+    padding-right: 0 !important;
+}
+.contest-fields-table td .form-control,
+.contest-fields-table td .form-select {
+    width: 100%;
+}
+.contest-fields-table td .input-group .form-control {
+    width: auto;
+}
+.contest-fields-table td .form-text {
+    font-size: 0.8rem;
+    margin-top: 0.15rem;
+}
+.contest-fields-table td .form-check { padding-left: 0; }
+.contest-form .page-header-bar {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border: 1px solid #dee2e6;
+    border-radius: 0.375rem;
+    padding: 0.75rem 1rem;
+    margin-bottom: 1rem;
+}
+.contest-form .page-header-bar h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
 .clr-field {
     display: block !important;
 }
@@ -196,6 +269,20 @@ div.submission-summary > span {
 table.submissions-table {
     width: auto;
 }
+.submissions-table tbody td {
+    vertical-align: middle;
+}
+
+/* Sticky header for submissions table */
+.submissions-table thead.thead-light {
+    position: sticky;
+    top: var(--navbar-height);
+    z-index: 10;
+}
+.submissions-table thead.thead-light th {
+    background-color: #e9ecef;
+    box-shadow: inset 0 -1px 0 #dee2e6;
+}
 
 .devmode {
     background-color: #295d8a !important;
@@ -207,7 +294,7 @@ table.submissions-table {
 
 .table-full-clickable-cell {
     border-collapse: separate; /* Because we need to set display:table for <a> we need to override this */
-    border-spacing: 0px 0px;
+    border-spacing: 0 0;
 }
 
 .table-full-clickable-cell tbody td:not(.testcase-results) {
@@ -249,4 +336,191 @@ table.table-full-clickable-cell tr .table-button-head-right-right{
 
 .timebutton {
     min-width: 9em;
+}
+
+.diff-title {
+    display: none;
+}
+
+/* Scoring hierarchy styles */
+.scoring-group {
+    border-left: 2px solid #dee2e6;
+    padding-left: 0.75rem;
+}
+.scoring-group-indent {
+    margin-left: 0.75rem;
+}
+.scoring-group-root {
+    margin-left: 0;
+}
+.scoring-group-header {
+    font-size: 1rem;
+}
+.scoring-group-root > .scoring-group-header {
+    font-size: 1.1rem;
+}
+.scoring-agg-pill {
+    font-size: 0.7rem;
+}
+.scoring-agg-sum { background-color: #d1e7dd; color: #0f5132; border: 1px solid #badbcc; }
+.scoring-agg-avg { background-color: #e7f3ff; color: #004085; border: 1px solid #b8daff; }
+.scoring-agg-min { background-color: #fff3cd; color: #856404; border: 1px solid #ffeeba; }
+.scoring-agg-max { background-color: #f3e5f5; color: #4a148c; border: 1px solid #d1c4e9; }
+
+.scoring-accept-badge {
+    background-color: #cfe2ff;
+    color: #084298;
+    border: 1px solid #b6d4fe;
+    font-size: 0.7rem;
+}
+
+.scoring-accept-pill {
+    font-size: 0.7rem;
+}
+.scoring-info {
+    font-size: 0.85rem;
+}
+.scoring-equation {
+    font-weight: normal;
+}
+.scoring-testcase-list {
+    font-size: 0.8rem;
+}
+.scoring-testcase-icon {
+    font-size: 0.7rem;
+}
+.scoring-testcase-name {
+    font-family: monospace;
+}
+.scoring-testcase-result {
+    text-align: left;
+    background: none;
+}
+.scoring-testcase-score {
+    font-weight: bold;
+}
+
+/* Timeline styles */
+#judgehost-timeline {
+    height: 400px;
+    width: 100%;
+}
+
+#judgehost-timeline svg {
+    font-family: sans-serif;
+    font-size: 10px;
+}
+
+.timeline-axis path,
+.timeline-axis line {
+    fill: none;
+    stroke: #000;
+    shape-rendering: crispEdges;
+}
+
+.timeline-rect:hover {
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+.timeline-tooltip {
+    position: absolute;
+    padding: 8px;
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    pointer-events: none;
+    font-size: 12px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+
+/* Score changes heatmap styles */
+#score-heatmap {
+    width: 100%;
+    min-height: 420px;
+    position: relative;
+}
+
+.heatmap-tooltip {
+    position: absolute;
+    visibility: hidden;
+    background: #212529;
+    color: #fff;
+    padding: 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    pointer-events: none;
+    z-index: 1000;
+}
+
+#score-changes-table thead th.sortable {
+    cursor: pointer;
+    user-select: none;
+}
+
+#score-changes-table thead th.sortable:hover {
+    background-color: #e9ecef;
+}
+
+#score-changes-table thead th.sorted-asc::after {
+    content: ' \25B2';
+    font-size: 0.7em;
+}
+
+#score-changes-table thead th.sorted-desc::after {
+    content: ' \25BC';
+    font-size: 0.7em;
+}
+
+#score-changes-table .score-value {
+    font-family: monospace;
+}
+
+#delta-threshold {
+    width: 200px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+/* Grouped table expand/collapse styles */
+.data-table .group-toggle-column,
+.data-table .group-toggle-cell {
+    width: 2rem;
+    min-width: 2rem;
+    max-width: 2rem;
+    padding: 0;
+    text-align: center;
+}
+
+/* Right-align the ID column in rejudgings table */
+#rejudgings-table td:nth-child(2),
+#rejudgings-table th:nth-child(2) {
+    text-align: right;
+}
+
+.group-toggle {
+    cursor: pointer;
+    display: inline-block;
+    user-select: none;
+}
+
+.group-toggle:hover {
+    color: var(--bs-primary);
+}
+
+.group-chevron {
+    font-size: 0.75rem;
+    width: 1em;
+    display: inline-block;
+    text-align: center;
+}
+
+.data-table .table-row-child td,
+.data-table .table-row-child a {
+    color: var(--bs-secondary);
+}
+
+.data-table .table-row-child .group-toggle-cell {
+    border-left: 3px solid var(--bs-primary);
 }
