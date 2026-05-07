@@ -61,6 +61,7 @@ body.static {
 
 a {
     text-decoration: none;
+    color: var(--a-color);
 }
 
 .submitform {
@@ -1005,5 +1006,56 @@ blockquote {
 
 .terminal-warning {
     color: #cb4b16; /* Solarized Orange */
+    font-weight: bold;
+}
+
+:root {
+    --primary-color: #00106b;
+    --primary-hover: #065a9a;
+
+    --a-color: #065a9a; 
+    
+    --main-padding: 12px;
+    --main-margin: 15px;
+    --border-radius: 6px;
+}
+
+.navbar {
+    background-color: var(--primary-color) !important;
+}
+
+.btn-primary, .btn-success {
+    background-color: var(--primary-color) !important;
+    border-color: var(--primary-color) !important;
+    padding: 8px 20px !important; 
+    border-radius: var(--border-radius) !important;
+}
+
+.btn-primary:hover, .btn-success:hover {
+    background-color: var(--primary-hover) !important;
+}
+
+.card {
+    border-radius: var(--border-radius);
+    margin-bottom: var(--main-margin);
+}
+
+
+
+
+.navbar-nav .nav-link {
+    color: var(--a-color) !important;
+    font-weight: 500; 
+    padding-left: 15px !important;
+    padding-right: 15px !important;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #e0e0e0 !important; 
+    text-decoration: none; 
+}
+
+.navbar-nav .nav-item.active .nav-link {
+    color: #ffffff !important;
     font-weight: bold;
 }
