@@ -1,0 +1,192 @@
+/* 
+   Custom Style for DOMjudge - HackerRank/BitBrabo Theme
+   Goal: Transform the green elements to blue and apply a modern look based on reference images.
+   Note: This CSS is designed to be added as a custom asset without modifying repository files.
+*/
+
+:root {
+    /* Color Palette - Blue Theme */
+    --primary-blue: #0066ff;
+    --primary-blue-hover: #0052cc;
+    --primary-blue-light: #e6f0ff;
+    --dark-bg: #1a1a1a;
+    --card-bg-light: #ffffff;
+    --card-bg-dark: #242424;
+    --text-main: #333333;
+    --text-light: #666666;
+    --text-on-dark: #ffffff;
+    --border-color: #e0e0e0;
+    
+    /* Success/Correct - Changing from Green to Blue as requested */
+    --status-correct: var(--primary-blue);
+    --status-correct-bg: var(--primary-blue-light);
+    
+    /* Font and Spacing */
+    --border-radius: 8px;
+    --transition-speed: 0.3s;
+}
+
+/* 1. Navigation Bar Customization */
+.navbar.bg-dark {
+    background-color: var(--dark-bg) !important;
+    border-bottom: 1px solid #333;
+    padding: 0.8rem 1rem;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    color: var(--text-on-dark) !important;
+}
+
+.nav-link, .btn-success.active {
+    color: var(--primary-blue) !important;
+    font-weight: 500;
+    margin: 0 5px;
+    transition: color var(--transition-speed);
+}
+
+.nav-link:hover, .nav-link.active{
+    color: var(--text-on-dark) !important;
+}
+
+/* 2. Buttons - Replacing Success (Green) with Blue */
+.btn-success {
+    background-color: var(--primary-blue) !important;
+    border-color: var(--primary-blue) !important;
+    color: white !important;
+    border-radius: var(--border-radius);
+    font-weight: 600;
+    transition: all var(--transition-speed);
+}
+
+.btn-success:hover, .btn-success:focus, .btn-success:active {
+    background-color: var(--primary-blue-hover) !important;
+    border-color: var(--primary-blue-hover) !important;
+    box-shadow: 0 4px 8px rgba(0, 102, 255, 0.2);
+}
+
+.btn-success.disabled, .btn-success:disabled {
+    background-color: #cccccc !important;
+    border-color: #cccccc !important;
+    opacity: 0.65;
+}
+
+/* 3. Scoreboard and Tables */
+.scoreboard {
+    border-collapse: separate;
+    border-spacing: 0 8px;
+    width: 20%;
+}
+
+.scoreboard thead tr {
+    background-color: transparent !important;
+}
+
+.scoreboard th {
+    color: var(--text-light);
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    font-weight: 700;
+    border: none !important;
+    padding: 10px;
+}
+
+.scoreboard tbody tr {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    transition: transform var(--transition-speed);
+}
+
+.scoreboard tbody tr:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.scoreboard td {
+    border-top: 1px solid var(--border-color) !important;
+    border-bottom: 1px solid var(--border-color) !important;
+    padding: 15px 10px;
+}
+
+.scoreboard td:first-child {
+    border-left: 1px solid var(--border-color) !important;
+    border-top-left-radius: var(--border-radius);
+    border-bottom-left-radius: var(--border-radius);
+}
+
+.scoreboard td:last-child {
+    border-right: 1px solid var(--border-color) !important;
+    border-top-right-radius: var(--border-radius);
+    border-bottom-right-radius: var(--border-radius);
+}
+
+/* 4. Problem Badges and Status Labels */
+/* Correct status - transforming Green to Blue */
+
+
+/* Specific DOMjudge classes for "Correct" */
+.score_correct {
+    color: white !important;
+}
+
+/* Correct status in submission list */
+.sol_correct, a[title="correct"] {
+    color: var(--primary-blue) !important;
+    font-weight: 700;
+}
+
+/* 5. Cards and Containers (HackerRank Style) */
+.card {
+    border: 1px solid var(--border-color);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+}
+
+
+.card-header {
+    background-color: transparent;
+    border-bottom: 1px solid var(--border-color);
+    font-weight: 700;
+}
+
+
+.col-md-6{
+    border: none;
+}
+
+/* 6. Dark Mode support (if enabled via class on body) */
+body.dark-mode {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+body.dark-mode .card, body.dark-mode .scoreboard tbody tr {
+    background-color: var(--card-bg-dark);
+    border-color: #333;
+}
+
+body.dark-mode .scoreboard td {
+    border-color: #333 !important;
+}
+
+/* 7. Specific adjustments for the submission list */
+#submission_list table {
+    border-radius: var(--border-radius);
+    overflow: hidden;
+}
+
+#submission_list th {
+    background-color: #f8f9fa;
+}
+
+/* Correct results in tables should be blue */
+td.sol_correct {
+    color: var(--primary-blue) !important;
+    background-color: var(--primary-blue-light) !important;
+}
+
+.teamoverview{
+    background-color: #0066ff6d;
+    border-radius: var(--border-radius);
+}
+
